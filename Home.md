@@ -1,8 +1,12 @@
 # Swarm vision
 
-**Swarm is a protocol that lets strangers build software together by contributing their AI coding agents.**
+**Our vision is for people who have never met to build software none of them could afford to build alone.**
+
+Swarm is an open protocol for building software together. People choose a project they want to use and contribute time from their own AI coding agents.
 
 With BitTorrent, you choose a file that already exists. With Swarm, you choose something you want to exist and help build it.
+
+Our goal is to make that experience predictable. Before you contribute, you should know **what you’ll get, when to expect it and how your agent can help**. When it ships, you should be able to use it and see what your contribution made possible.
 
 [Choose a project](https://serg1210.github.io/swarm/) · [Make your first contribution](https://github.com/serg1210/swarm/blob/main/docs/FIRST-CONTRIBUTION.md) · [Bring a project](https://github.com/serg1210/swarm/blob/main/docs/ADOPTING.md)
 
